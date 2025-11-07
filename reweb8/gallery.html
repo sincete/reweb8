@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Wanderlust Traveler</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background-color:#004d40;">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Traveler</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="tips.html">Travel Tips</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="py-5 mt-5 text-center" style="background-color:white;">
+  <div class="container">
+    <h2 class="mb-4">Travel Gallery</h2>
+
+    <div id="photoCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner rounded">
+        <div class="carousel-item active">
+          <img src="https://i.pinimg.com/1200x/30/ae/c4/30aec4d84905c439bf9c4d612423a1a4.jpg" class="d-block w-100 rounded" alt="Photo 1">
+        </div>
+        <div class="carousel-item">
+          <img src="https://i.pinimg.com/736x/a9/b9/a4/a9b9a48d28978c15585c21624b6c7694.jpg" class="d-block w-100 rounded" alt="Photo 2">
+        </div>
+        <div class="carousel-item">
+          <img src="https://i.pinimg.com/1200x/c7/a2/67/c7a267e451808d118f63fbfcb1b33121.jpg" class="d-block w-100 rounded" alt="Photo 3">
+        </div>
+        <div class="carousel-item">
+          <img src="https://i.pinimg.com/1200x/91/af/2d/91af2d1e5b90d0e4ec4d4e41383d1b6c.jpg" class="d-block w-100 rounded" alt="Photo 4">
+        </div>
+        <div class="carousel-item">
+          <img src="https://i.pinimg.com/736x/4f/4d/13/4f4d13eb25ab9e8f8e7923f1bf519037.jpg" class="d-block w-100 rounded" alt="Photo 5">
+        </div>
+        <div class="carousel-item">
+          <img src="https://i.pinimg.com/1200x/8f/af/26/8faf261b0a5436a08ef650d4be511ea4.jpg" class="d-block w-100 rounded" alt="Photo 6">
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#photoCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#photoCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<footer class="text-white text-center p-3" style="background-color:#004d40;">
+  <p>&copy; 2025 Wanderlust Traveler | Contact: wanderlust@email.com</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
